@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  ✅ Versión actual: <b>1.7.1 — The Bestiary Update</b> (15 nov 2026)
+  ✅ Versión actual: <b>1.8.0 — The Jujutsu High Update</b> (10 dic 2026)
 </p>
 
 ---
@@ -48,8 +48,8 @@
 
 👉 Todo explicado en la **[Wiki](https://github.com/Megambit-mc/cursed-awakening/wiki/Inicio)**.
 
-## 🆕 Novedades de la 1.7.1 — The Bestiary Update
-**50 maldiciones nuevas** del anime y de los miedos humanos con su bestiario, un mod sin partículas de Minecraft, pantallas nuevas para cada menú, destrucción a escala de calamidad para Sukuna, Yuki, Uraume y Jogo, una Furia Estelar rehecha, un sistema de poder más sencillo con la **Defensa** a la vista, defensas contra dominios como en el canon, los lugares de la historia rehechos, el muñeco de entrenamiento y un servidor mucho más ligero. Ver [Versiones](https://github.com/Megambit-mc/cursed-awakening/wiki/Versiones) y el [changelog](CHANGELOG.md).
+## 🆕 Novedades de la 1.8.0 — The Jujutsu High Update
+La actualización de la historia: la **Escuela de Hechicería de Tokio** con sus maestros, un **prólogo en orden canon** para cada tipo de jugador, el **arco del Cine** con Nanami, Junpei y Mahito, **encargos diarios** bajo un Velo, **once Expansiones de Dominio con interior propio**, una técnica nueva (**Medusa**), el **Nuevo Estilo de Sombras**, la energía maldita como un **aura del anime**, **más movilidad con el Reforzamiento** (dash, doble salto, correr por paredes), un **HUD más claro y configurable**, shikigamis rehechos y 120 poses del jugador. Ver [Versiones](https://github.com/Megambit-mc/cursed-awakening/wiki/Versiones) y el [changelog](CHANGELOG.md).
 
 ## 📥 Descarga e instalación
 

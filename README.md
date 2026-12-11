@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  ✅ Current version: <b>1.7.1 — The Bestiary Update</b> (Nov 15, 2026)
+  ✅ Current version: <b>1.8.0 — The Jujutsu High Update</b> (Dec 10, 2026)
 </p>
 
 ---
@@ -48,8 +48,8 @@
 
 👉 Everything explained in the **[Wiki](https://github.com/Megambit-mc/cursed-awakening/wiki)**.
 
-## 🆕 What's new in 1.7.1 — The Bestiary Update
-**50 new curses** from the anime and from human fears with their bestiary, a mod with no Minecraft particles, new screens for every menu, calamity-scale destruction for Sukuna, Yuki, Uraume and Jogo, a reworked Star Rage, a simpler power system with visible **Defense**, source-accurate anti-domain techniques, rebuilt story locations, the Training Dummy and a much lighter server. See [Versions](https://github.com/Megambit-mc/cursed-awakening/wiki/Versions) and the [changelog](CHANGELOG.md).
+## 🆕 What's new in 1.8.0 — The Jujutsu High Update
+The story update: **Tokyo Jujutsu High** with its teachers, a **prologue in canon order** for every kind of player, the **Cinema arc** with Nanami, Junpei and Mahito, **daily jobs** under a Veil, **eleven Domain Expansions with their own interior**, a new technique (**Jellyfish**), the **New Shadow Style**, cursed energy as an **anime aura**, **faster movement with Reinforcement** (dash, double jump, wall run), a **cleaner, fully configurable HUD**, remodelled shikigami and 120 player poses. See [Versions](https://github.com/Megambit-mc/cursed-awakening/wiki/Versions) and the [changelog](CHANGELOG.md).
 
 ## 📥 Download and install
 
