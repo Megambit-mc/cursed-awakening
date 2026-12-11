@@ -25,12 +25,10 @@
 
 ---
 
-<!-- Capturas: guarda las imágenes en .github/assets/ y quita el comentario.
 <p align="center">
-  <img src=".github/assets/shot-domain.png" width="49%"> <img src=".github/assets/shot-boss.png" width="49%">
-  <img src=".github/assets/shot-ten-shadows.png" width="49%"> <img src=".github/assets/shot-sorcerer-screen.png" width="49%">
+  <img src=".github/assets/shot-unlimited-void.png" width="49%"> <img src=".github/assets/shot-jogo.png" width="49%">
+  <img src=".github/assets/shot-ten-shadows.png" width="49%"> <img src=".github/assets/shot-k-technique.png" width="49%">
 </p>
--->
 
 ## ✨ Qué trae
 
