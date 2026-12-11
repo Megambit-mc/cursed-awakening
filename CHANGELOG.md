@@ -1,6 +1,8 @@
 # Changelog
 
-## 1.8.0 — The Jujutsu High Update (in development)
+## 1.8.0 — The Jujutsu High Update
+
+*Released December 10, 2026 · CurseForge. · Publicada el 10 de diciembre de 2026 · CurseForge.*
 
 ### 🇬🇧 English
 
